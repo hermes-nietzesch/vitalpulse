@@ -1,0 +1,5 @@
+{
+  "name": "VitalPulse",
+  "description": "A high-precision medical emergency response app for blood donation and life-saving interventions.",
+  "requestFramePermissions": ["geolocation"]
+}
